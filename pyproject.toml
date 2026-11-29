@@ -1,7 +1,7 @@
 [project]
 name = "recipe-draft"
 version = "0.1.0"
-description = "Add your description here"
+description = "Save online recipes as a draft to markdown."
 readme = "README.md"
 authors = [
     { name = "Jan Rahman", email = "44271158+janrahman@users.noreply.github.com" }
